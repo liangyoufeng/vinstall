@@ -25,8 +25,7 @@ XRAY_VERSION="v26.6.27"
 VERSION="$NP_VERSION"
 NODE_HOME="/usr/local/nodeprotocol"
 NP_SELF_URLS=(
-    "https://www.geto.im/oneclick/install.sh"
-    "https://www.geto.im/oneclick"
+    "https://v4.gh-proxy.org/https://raw.githubusercontent.com/liangyoufeng/vinstall/refs/heads/main/oneclick-install.sh.sh"
 )
 META_DIR="$NODE_HOME/meta"
 CLASH_DIR="$NODE_HOME/clash"
@@ -905,7 +904,7 @@ install_core() (
     local installer
     installer="$(mktemp)" || exit 1
     trap 'rm -f "$installer"' EXIT
-    curl -fsS --connect-timeout 15 --max-time 30 -o "$installer" https://www.geto.im/cores/install.sh &&
+    curl -fsS --connect-timeout 15 --max-time 30 -o "$installer" https://v4.gh-proxy.org/https://github.com/liangyoufeng/vinstall/blob/main/cores-install.sh &&
         bash "$installer" "$1"
 )
 
