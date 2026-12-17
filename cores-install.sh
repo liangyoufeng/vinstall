@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-base="https://www.geto.im/cores"
+base="https://v4.gh-proxy.org/https://raw.githubusercontent.com/liangyoufeng/vinstall/refs/heads/main/"
 core="${1:-}"
 arch="$(uname -m)"
 case "$core:$arch" in
