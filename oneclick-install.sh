@@ -668,7 +668,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 # Same default candidate list as 3x-ui's live Reality scanner.
 SCAN_CANDIDATES = [
-    "www.sony.com",
+    "aws.amazon.com",
 ]
 
 # Reality copies one handshake message into an 8192-byte buffer. Microsoft's
